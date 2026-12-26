@@ -36,7 +36,6 @@ update -Disk
 
 ## Notes
 
-- Requires **Administrator** privileges
 - PSWindowsUpdate module is installed automatically on first run
 - Requires [winget](https://github.com/microsoft/winget-cli) for app updates
 - Temp cleanup:
@@ -48,5 +47,4 @@ update -Disk
 
 - Windows 10/11
 - PowerShell 5.1+
-- Administrator rights
 - Internet connection
