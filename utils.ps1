@@ -109,7 +109,7 @@ if ($failed) {
     }
     catch {
         Write-Host "Administrator operation cancelled or failed: $_" -ForegroundColor Red
-        return
+        Write-Host "Continuing with application updates..." -ForegroundColor Cyan
     }
 
     Write-Host "`n=== Checking app updates ===" -ForegroundColor Cyan
